@@ -4,6 +4,7 @@
 #import <YouTubeHeader/HAMDefaultABRPolicy.h>
 #import <YouTubeHeader/HAMFormatDescription.h>
 #import <YouTubeHeader/HAMInputSampleBuffer.h>
+#import <YouTubeHeader/HAMVideoDecoder.h>
 #import <YouTubeHeader/HAMVideoDecoderDelegate.h>
 #import <YouTubeHeader/HAMVPXVideoDecoder.h>
 #import <YouTubeHeader/MLABRPolicyNew.h>

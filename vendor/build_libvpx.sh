@@ -38,6 +38,6 @@ CC="$CC" CXX="$CXX" AR="$AR" STRIP="$STRIP" NM="$NM" \
     --enable-vp9-decoder \
     --extra-cflags="$EXTRA_CFLAGS"
 
-make -j"$(sysctl -n hw.ncpu)" libvpx.a
+make -j"$(sysctl -n hw.ncpu)" target=libs libvpx.a
 
 echo "==> Done: $BUILD_DIR/libvpx.a"

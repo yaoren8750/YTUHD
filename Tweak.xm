@@ -21,11 +21,6 @@ extern "C" {
     BOOL RowThreading();
 }
 
-@interface HAMVideoDecoder : NSObject
-@property (nonatomic, readwrite, weak) id<HAMVideoDecoderDelegate> delegate;
-- (void)terminate;
-@end
-
 static HAMVideoDecoder *prepareDecoder(MLVideoDecoderFactory *self, id delegate, id delegateQueue, HAMFormatDescription *formatDescription, NSDictionary *pixelBufferAttributes) {
     HAMVideoDecoder *preparedDecoder = [self valueForKey:@"_preparedDecoder"];
     if (preparedDecoder) {
